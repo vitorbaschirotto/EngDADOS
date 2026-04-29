@@ -1,0 +1,26 @@
+[tool.poetry]
+name = "spark-delta-iceberg-lab"
+version = "0.1.0"
+description = "Ambiente unico PySpark com Delta Lake e Apache Iceberg para atividades academicas."
+authors = ["Vitor <vitor@example.com>"]
+readme = "README.md"
+package-mode = false
+
+[tool.poetry.dependencies]
+python = "^3.11"
+pyspark = "3.5.1"
+delta-spark = "3.2.0"
+jupyterlab = "4.2.5"
+notebook = "7.2.2"
+ipykernel = "6.29.5"
+pandas = "2.2.3"
+pyarrow = "17.0.0"
+mkdocs = "1.6.1"
+mkdocs-material = "9.5.39"
+
+[tool.poetry.group.dev.dependencies]
+black = "24.8.0"
+
+[build-system]
+requires = ["poetry-core>=1.9.0"]
+build-backend = "poetry.core.masonry.api"

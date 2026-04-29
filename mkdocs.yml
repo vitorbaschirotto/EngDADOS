@@ -1,0 +1,10 @@
+site_name: Trabalho Spark + Delta + Iceberg
+site_url: https://seu-usuario.github.io/spark-delta-iceberg-lab/
+theme:
+  name: material
+  language: pt-BR
+nav:
+  - Contextualizacao: index.md
+  - Apache Spark (PySpark): pyspark.md
+  - Apache Iceberg: iceberg.md
+  - Delta Lake: delta.md
